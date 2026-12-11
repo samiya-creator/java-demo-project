@@ -15,7 +15,7 @@ Use this project to learn Java by example or clone it to test Java syntax highli
 - **Project:** Java Demo Project
 - **Repository name:** `java-demo-project`
 - **Author and maintainer:** **Samiya Khan**
-- **GitHub profile:** [@samiyakhandev-sudo](https://github.com/samiyakhandev-sudo)
+- **GitHub profile:** [@samiya-creator](https://github.com/samiya-creator)
 - **Contact:** [info.gktalk@gmail.com](mailto:info.gktalk@gmail.com)
 - **Primary purpose:** Java language demonstrations and IDE / editor compatibility testing
 - **Java version:** JDK 21
