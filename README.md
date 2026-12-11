@@ -172,7 +172,6 @@ Add these topics in the repository's **About → Topics** section on GitHub to h
 
 Created and maintained by **Samiya Khan**.
 
-- GitHub: [@samiyakhandev-sudo](https://github.com/samiyakhandev-sudo)
 - Email: [info.gktalk@gmail.com](mailto:info.gktalk@gmail.com)
 
 If you use this repository to test Java support in an IDE, editor, compiler, or language server, consider starring the repository and sharing your feedback.
